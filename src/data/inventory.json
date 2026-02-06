@@ -1,0 +1,2247 @@
+{
+  "locationGroups": [
+    {
+      "id": "bus-shelter",
+      "name": "Bus Shelter",
+      "description": "1 venues, 290 devices",
+      "partners": [
+        {
+          "id": "partner-61",
+          "name": "Transjakarta",
+          "venueType": "Bus Shelter",
+          "address": "DKI Jakarta",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 290,
+          "deviceOwnership": "Glassbox",
+          "revenueShare": {
+            "glassbox": 35,
+            "venuePartner": 35,
+            "sales": 30,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 16667,
+            "perWeek": 125000,
+            "perMonth": 500000
+          },
+          "dailyImpressions": 50000,
+          "maxAdsPerRotation": 5,
+          "availableAdDurations": [
+            30,
+            60
+          ],
+          "operatingHoursPerDay": 18,
+          "bookedSlots": 0,
+          "notes": "Iklan dari Glassbox"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel",
+      "description": "1 venues, 141 devices",
+      "partners": [
+        {
+          "id": "partner-63",
+          "name": "Hotel Anara",
+          "venueType": "Hotel",
+          "address": "Cengkareng",
+          "installationStatus": "Terpasang",
+          "deviceCount": 141,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 50,
+            "venuePartner": 50,
+            "sales": 0,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 5000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 24,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "billiard",
+      "name": "Billiard",
+      "description": "18 venues, 32 devices",
+      "partners": [
+        {
+          "id": "partner-1",
+          "name": "Swissbel Hotel Bogor",
+          "venueType": "Billiard",
+          "address": "Bogor",
+          "installationStatus": "Terpasang",
+          "deviceCount": 8,
+          "deviceOwnership": "Glassbox",
+          "revenueShare": {
+            "glassbox": 70,
+            "venuePartner": 0,
+            "sales": 0,
+            "partner": 30
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Device: 4 monitor, 3 TV, 1 digital signage"
+        },
+        {
+          "id": "partner-12",
+          "name": "Nine O Billiard",
+          "venueType": "Billiard",
+          "address": "Beji, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-24",
+          "name": "Jogja Billiard JakSel",
+          "venueType": "Billiard",
+          "address": "Pancoran, Jakarta Selatan",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 30,
+            "venuePartner": 60,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+        },
+        {
+          "id": "partner-29",
+          "name": "Maestro Billiard South City",
+          "venueType": "Billiard",
+          "address": "South City, Tangerang",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+        },
+        {
+          "id": "partner-30",
+          "name": "Maestro Billiard Signature",
+          "venueType": "Billiard",
+          "address": "Lebak Bulus, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-31",
+          "name": "Aksen Billiard",
+          "venueType": "Billiard",
+          "address": "Ciputat, Tangerang",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-32",
+          "name": "Primavera Billiard",
+          "venueType": "Billiard",
+          "address": "Bintaro, Tangerang Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-36",
+          "name": "Play Billiard",
+          "venueType": "Billiard",
+          "address": "Fatmawati, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 6,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-37",
+          "name": "Blues Billiard",
+          "venueType": "Billiard",
+          "address": "Pondok Aren, Tangerang Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-38",
+          "name": "Rumah Billiard e'R Tiga",
+          "venueType": "Billiard",
+          "address": "Ciputat, Tangerang",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-40",
+          "name": "Tryfate Billiard",
+          "venueType": "Billiard",
+          "address": "Moch Kahfi, Jagakarsa",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-41",
+          "name": "Bukit Jaya Billiard",
+          "venueType": "Billiard",
+          "address": "Cibinong",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-42",
+          "name": "Jogja Billiard Margonda",
+          "venueType": "Billiard",
+          "address": "Margonda, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-49",
+          "name": "Tenggara space (billard& Cafe)",
+          "venueType": "Billiard",
+          "address": "Sukmajaya, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-51",
+          "name": "Domain Billiard",
+          "venueType": "Billiard",
+          "address": "Serpong",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-52",
+          "name": "Underground Billiard",
+          "venueType": "Billiard",
+          "address": "Pasaraya, Blok M",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-53",
+          "name": "Cannon billiard",
+          "venueType": "Billiard",
+          "address": "Margona, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-59",
+          "name": "Alva Billiard",
+          "venueType": "Billiard",
+          "address": "Jalan Juanda, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "coffee-shop",
+      "name": "Coffee Shop",
+      "description": "20 venues, 26 devices",
+      "partners": [
+        {
+          "id": "partner-3",
+          "name": "Coffinancial",
+          "venueType": "Coffee Shop",
+          "address": "Tj. Duren, Jakarta Barat",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-5",
+          "name": "Booster",
+          "venueType": "Coffee Shop",
+          "address": "Srengseng, Jakarta Barat",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-6",
+          "name": "Galleon",
+          "venueType": "Coffee Shop",
+          "address": "Pesanggrahan, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-7",
+          "name": "Aksara",
+          "venueType": "Coffee Shop",
+          "address": "Cinere, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-9",
+          "name": "Larassa",
+          "venueType": "Coffee Shop",
+          "address": "Cinere, Depok",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-19",
+          "name": "DiBlue Cafe",
+          "venueType": "Coffee Shop",
+          "address": "Antasari, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-20",
+          "name": "Kenkin Eatery",
+          "venueType": "Coffee Shop",
+          "address": "Cinere, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 3,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-26",
+          "name": "Deracikan Blok M",
+          "venueType": "Coffee Shop",
+          "address": "Blok M, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 30,
+            "venuePartner": 60,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-27",
+          "name": "Thirthy 8th",
+          "venueType": "Coffee Shop",
+          "address": "Rawa Buaya, Jakarta Barat",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-28",
+          "name": "Deracikan Coffee and Bar",
+          "venueType": "Coffee Shop",
+          "address": "Pasar Raya, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 30,
+            "venuePartner": 60,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-33",
+          "name": "Moka Kabana Coffee",
+          "venueType": "Coffee Shop",
+          "address": "Terminal 3 Soetta",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-43",
+          "name": "AS Bakes and Coffee",
+          "venueType": "Coffee Shop",
+          "address": "Duri Kepa, Kb Jeruk",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-45",
+          "name": "Gudda Coffee",
+          "venueType": "Coffee Shop",
+          "address": "Parkiran GBK",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+        },
+        {
+          "id": "partner-47",
+          "name": "Batakoffie",
+          "venueType": "Coffee Shop",
+          "address": "Sukmajaya, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-50",
+          "name": "Kode-in Coffee and Eatery",
+          "venueType": "Coffee Shop",
+          "address": "Jalan Gema Insani, Sukmajaya, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-54",
+          "name": "Antasaji Cafe Blok M",
+          "venueType": "Coffee Shop",
+          "address": "Blok M",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-55",
+          "name": "Antasaji Antasari",
+          "venueType": "Coffee Shop",
+          "address": "Antasari",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-56",
+          "name": "Panda Cafe",
+          "venueType": "Coffee Shop",
+          "address": "Cipayung Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-57",
+          "name": "Sisimu Coffee",
+          "venueType": "Coffee Shop",
+          "address": "Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-60",
+          "name": "Coffee Time Depok",
+          "venueType": "Coffee Shop",
+          "address": "Tapo, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "university",
+      "name": "University",
+      "description": "2 venues, 10 devices",
+      "partners": [
+        {
+          "id": "partner-2",
+          "name": "FMIPA UI",
+          "venueType": "University",
+          "address": "Depok",
+          "installationStatus": "Terpasang",
+          "deviceCount": 9,
+          "deviceOwnership": "Glassbox",
+          "revenueShare": {
+            "glassbox": 70,
+            "venuePartner": 0,
+            "sales": 0,
+            "partner": 30
+          },
+          "rateCard": {
+            "perDay": 10000,
+            "perWeek": 75000,
+            "perMonth": 300000
+          },
+          "dailyImpressions": 10000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-25",
+          "name": "IBI Kosgoro 1957",
+          "venueType": "University",
+          "address": "Jagakarsa, Jakarta Selatan",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 10000,
+            "perWeek": 75000,
+            "perMonth": 300000
+          },
+          "dailyImpressions": 10000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "description": "8 venues, 8 devices",
+      "partners": [
+        {
+          "id": "partner-23",
+          "name": "De Koeta Radja Cinere",
+          "venueType": "Restaurant",
+          "address": "Cinere, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-34",
+          "name": "Kitchen Avenue RS Carolus",
+          "venueType": "Restaurant",
+          "address": "Salemba, Jakarta Pusat",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-35",
+          "name": "Kitchen Avenue Eka Hospital",
+          "venueType": "Restaurant",
+          "address": "BSD, Tangerang Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-39",
+          "name": "Meat.think",
+          "venueType": "Restaurant",
+          "address": "Cinere, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-44",
+          "name": "Ramen Boy",
+          "venueType": "Restaurant",
+          "address": "Duri Kepa, Kb Jeruk",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+        },
+        {
+          "id": "partner-46",
+          "name": "Kwang Kwang",
+          "venueType": "Restaurant",
+          "address": "Jalan Raya Abdul Ghani, Kalibaru, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+        },
+        {
+          "id": "partner-48",
+          "name": "Misoa Fusion 369 kuningan",
+          "venueType": "Restaurant",
+          "address": "Dapur Raya, Blok M",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-58",
+          "name": "Kirishima Restaurant",
+          "venueType": "Restaurant",
+          "address": "Fatmawati",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "description": "3 venues, 6 devices",
+      "partners": [
+        {
+          "id": "partner-16",
+          "name": "Dikota Bakyard",
+          "venueType": "Bar",
+          "address": "Cilandak, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-18",
+          "name": "D'Brown Resto & Bar",
+          "venueType": "Bar",
+          "address": "Cilandak, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-21",
+          "name": "Hartaka Space & Bar",
+          "venueType": "Bar",
+          "address": "Tebet, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 3,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "barbershop",
+      "name": "Barbershop",
+      "description": "5 venues, 5 devices",
+      "partners": [
+        {
+          "id": "partner-8",
+          "name": "Knapcuts",
+          "venueType": "Barbershop",
+          "address": "Cinere, Depok",
+          "installationStatus": "Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-11",
+          "name": "Nine O Barbershop",
+          "venueType": "Barbershop",
+          "address": "Beji, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-13",
+          "name": "Nine O Gandul",
+          "venueType": "Barbershop",
+          "address": "Cinere, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-14",
+          "name": "Nine O Jagakarsa",
+          "venueType": "Barbershop",
+          "address": "Jagakarsa, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        },
+        {
+          "id": "partner-15",
+          "name": "Gaya Barbershop",
+          "venueType": "Barbershop",
+          "address": "Limo, Depok",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "bar-billiard",
+      "name": "Bar, Billiard",
+      "description": "1 venues, 3 devices",
+      "partners": [
+        {
+          "id": "partner-10",
+          "name": "New Viva",
+          "venueType": "Bar, Billiard",
+          "address": "Cinere, Depok",
+          "installationStatus": "Terpasang",
+          "deviceCount": 3,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 8333,
+            "perWeek": 62500,
+            "perMonth": 250000
+          },
+          "dailyImpressions": 4000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 10,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "coffee-shop-billiard",
+      "name": "Coffee Shop, Billiard",
+      "description": "1 venues, 3 devices",
+      "partners": [
+        {
+          "id": "partner-22",
+          "name": "Hartaka Coffee",
+          "venueType": "Coffee Shop, Billiard",
+          "address": "Tebet, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 3,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 2500,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 14,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "klinik-kecantikan",
+      "name": "Klinik Kecantikan",
+      "description": "1 venues, 2 devices",
+      "partners": [
+        {
+          "id": "partner-4",
+          "name": "A Glow",
+          "venueType": "Klinik Kecantikan",
+          "address": "Tj. Duren, Jakarta Barat",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 2,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 12,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "fitness-center",
+      "name": "Fitness Center",
+      "description": "1 venues, 1 devices",
+      "partners": [
+        {
+          "id": "partner-17",
+          "name": "Sky High Studio",
+          "venueType": "Fitness Center",
+          "address": "Kby Lama, Jakarta Selatan",
+          "installationStatus": "Belum Terpasang",
+          "deviceCount": 1,
+          "deviceOwnership": "Venue Partner",
+          "revenueShare": {
+            "glassbox": 40,
+            "venuePartner": 50,
+            "sales": 10,
+            "partner": 0
+          },
+          "rateCard": {
+            "perDay": 6667,
+            "perWeek": 50000,
+            "perMonth": 200000
+          },
+          "dailyImpressions": 3000,
+          "maxAdsPerRotation": 8,
+          "availableAdDurations": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "operatingHoursPerDay": 16,
+          "bookedSlots": 0,
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Standard pricing for direct clients",
+      "durationDiscounts": [
+        {
+          "id": "d1",
+          "minDays": 1,
+          "maxDays": 13,
+          "label": "Less than 2 weeks",
+          "discountPercent": 0
+        },
+        {
+          "id": "d2",
+          "minDays": 14,
+          "maxDays": 29,
+          "label": "2 weeks",
+          "discountPercent": 5
+        },
+        {
+          "id": "d3",
+          "minDays": 30,
+          "maxDays": 89,
+          "label": "1 month",
+          "discountPercent": 10
+        },
+        {
+          "id": "d4",
+          "minDays": 90,
+          "maxDays": 179,
+          "label": "3 months",
+          "discountPercent": 15
+        },
+        {
+          "id": "d5",
+          "minDays": 180,
+          "maxDays": 364,
+          "label": "6 months",
+          "discountPercent": 20
+        },
+        {
+          "id": "d6",
+          "minDays": 365,
+          "maxDays": 9999,
+          "label": "12 months",
+          "discountPercent": 25
+        }
+      ],
+      "locationDiscounts": [
+        {
+          "id": "l1",
+          "minLocations": 1,
+          "maxLocations": 2,
+          "label": "1-2 locations",
+          "discountPercent": 0
+        },
+        {
+          "id": "l2",
+          "minLocations": 3,
+          "maxLocations": 5,
+          "label": "3-5 locations",
+          "discountPercent": 5
+        },
+        {
+          "id": "l3",
+          "minLocations": 6,
+          "maxLocations": 10,
+          "label": "6-10 locations",
+          "discountPercent": 10
+        },
+        {
+          "id": "l4",
+          "minLocations": 11,
+          "maxLocations": null,
+          "label": "11+ locations",
+          "discountPercent": 15
+        }
+      ]
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "description": "Special rates for advertising agencies",
+      "durationDiscounts": [
+        {
+          "id": "d1",
+          "minDays": 1,
+          "maxDays": 13,
+          "label": "Less than 2 weeks",
+          "discountPercent": 10
+        },
+        {
+          "id": "d2",
+          "minDays": 14,
+          "maxDays": 29,
+          "label": "2 weeks",
+          "discountPercent": 15
+        },
+        {
+          "id": "d3",
+          "minDays": 30,
+          "maxDays": 89,
+          "label": "1 month",
+          "discountPercent": 20
+        },
+        {
+          "id": "d4",
+          "minDays": 90,
+          "maxDays": 179,
+          "label": "3 months",
+          "discountPercent": 25
+        },
+        {
+          "id": "d5",
+          "minDays": 180,
+          "maxDays": 364,
+          "label": "6 months",
+          "discountPercent": 30
+        },
+        {
+          "id": "d6",
+          "minDays": 365,
+          "maxDays": 9999,
+          "label": "12 months",
+          "discountPercent": 35
+        }
+      ],
+      "locationDiscounts": [
+        {
+          "id": "l1",
+          "minLocations": 1,
+          "maxLocations": 2,
+          "label": "1-2 locations",
+          "discountPercent": 5
+        },
+        {
+          "id": "l2",
+          "minLocations": 3,
+          "maxLocations": 5,
+          "label": "3-5 locations",
+          "discountPercent": 10
+        },
+        {
+          "id": "l3",
+          "minLocations": 6,
+          "maxLocations": 10,
+          "label": "6-10 locations",
+          "discountPercent": 15
+        },
+        {
+          "id": "l4",
+          "minLocations": 11,
+          "maxLocations": null,
+          "label": "11+ locations",
+          "discountPercent": 20
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "description": "Premium rates for large enterprise clients",
+      "durationDiscounts": [
+        {
+          "id": "d1",
+          "minDays": 1,
+          "maxDays": 13,
+          "label": "Less than 2 weeks",
+          "discountPercent": 5
+        },
+        {
+          "id": "d2",
+          "minDays": 14,
+          "maxDays": 29,
+          "label": "2 weeks",
+          "discountPercent": 10
+        },
+        {
+          "id": "d3",
+          "minDays": 30,
+          "maxDays": 89,
+          "label": "1 month",
+          "discountPercent": 15
+        },
+        {
+          "id": "d4",
+          "minDays": 90,
+          "maxDays": 179,
+          "label": "3 months",
+          "discountPercent": 20
+        },
+        {
+          "id": "d5",
+          "minDays": 180,
+          "maxDays": 364,
+          "label": "6 months",
+          "discountPercent": 25
+        },
+        {
+          "id": "d6",
+          "minDays": 365,
+          "maxDays": 9999,
+          "label": "12 months",
+          "discountPercent": 30
+        }
+      ],
+      "locationDiscounts": [
+        {
+          "id": "l1",
+          "minLocations": 1,
+          "maxLocations": 2,
+          "label": "1-2 locations",
+          "discountPercent": 5
+        },
+        {
+          "id": "l2",
+          "minLocations": 3,
+          "maxLocations": 5,
+          "label": "3-5 locations",
+          "discountPercent": 10
+        },
+        {
+          "id": "l3",
+          "minLocations": 6,
+          "maxLocations": 10,
+          "label": "6-10 locations",
+          "discountPercent": 12
+        },
+        {
+          "id": "l4",
+          "minLocations": 11,
+          "maxLocations": null,
+          "label": "11+ locations",
+          "discountPercent": 15
+        }
+      ]
+    }
+  ]
+}

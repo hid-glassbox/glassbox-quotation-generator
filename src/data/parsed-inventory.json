@@ -1,0 +1,1115 @@
+[
+  {
+    "no": 1,
+    "name": "Swissbel Hotel Bogor",
+    "venueType": "Billiard",
+    "address": "Bogor",
+    "contractStatus": "Signed",
+    "installationStatus": "Terpasang",
+    "deviceCount": 8,
+    "deviceOwnership": "Glassbox",
+    "revenueShare": {
+      "glassbox": 70,
+      "venuePartner": 0,
+      "sales": 0,
+      "partner": 30
+    },
+    "notes": "Device: 4 monitor, 3 TV, 1 digital signage"
+  },
+  {
+    "no": 2,
+    "name": "FMIPA UI",
+    "venueType": "University",
+    "address": "Depok",
+    "contractStatus": "Signed",
+    "installationStatus": "Terpasang",
+    "deviceCount": 9,
+    "deviceOwnership": "Glassbox",
+    "revenueShare": {
+      "glassbox": 70,
+      "venuePartner": 0,
+      "sales": 0,
+      "partner": 30
+    },
+    "notes": ""
+  },
+  {
+    "no": 3,
+    "name": "Coffinancial",
+    "venueType": "Coffee Shop",
+    "address": "Tj. Duren, Jakarta Barat",
+    "contractStatus": "Signed",
+    "contractDate": 45716,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 4,
+    "name": "A Glow",
+    "venueType": "Klinik Kecantikan",
+    "address": "Tj. Duren, Jakarta Barat",
+    "contractStatus": "Signed",
+    "contractDate": 45716,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 5,
+    "name": "Booster",
+    "venueType": "Coffee Shop",
+    "address": "Srengseng, Jakarta Barat",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 6,
+    "name": "Galleon",
+    "venueType": "Coffee Shop",
+    "address": "Pesanggrahan, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45727,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 7,
+    "name": "Aksara",
+    "venueType": "Coffee Shop",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45723,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 8,
+    "name": "Knapcuts",
+    "venueType": "Barbershop",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 9,
+    "name": "Larassa",
+    "venueType": "Coffee Shop",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45728,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 10,
+    "name": "New Viva",
+    "venueType": "Bar, Billiard",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Terpasang",
+    "deviceCount": 3,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 11,
+    "name": "Nine O Barbershop",
+    "venueType": "Barbershop",
+    "address": "Beji, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 12,
+    "name": "Nine O Billiard",
+    "venueType": "Billiard",
+    "address": "Beji, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 13,
+    "name": "Nine O Gandul",
+    "venueType": "Barbershop",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 14,
+    "name": "Nine O Jagakarsa",
+    "venueType": "Barbershop",
+    "address": "Jagakarsa, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 15,
+    "name": "Gaya Barbershop",
+    "venueType": "Barbershop",
+    "address": "Limo, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 16,
+    "name": "Dikota Bakyard",
+    "venueType": "Bar",
+    "address": "Cilandak, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 17,
+    "name": "Sky High Studio",
+    "venueType": "Fitness Center",
+    "address": "Kby Lama, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 18,
+    "name": "D'Brown Resto & Bar",
+    "venueType": "Bar",
+    "address": "Cilandak, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 19,
+    "name": "DiBlue Cafe",
+    "venueType": "Coffee Shop",
+    "address": "Antasari, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45723,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 20,
+    "name": "Kenkin Eatery",
+    "venueType": "Coffee Shop",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 3,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 21,
+    "name": "Hartaka Space & Bar",
+    "venueType": "Bar",
+    "address": "Tebet, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 3,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 22,
+    "name": "Hartaka Coffee",
+    "venueType": "Coffee Shop, Billiard",
+    "address": "Tebet, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 3,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 23,
+    "name": "De Koeta Radja Cinere",
+    "venueType": "Restaurant",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45720,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 24,
+    "name": "Jogja Billiard JakSel",
+    "venueType": "Billiard",
+    "address": "Pancoran, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45830,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 30,
+      "venuePartner": 60,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+  },
+  {
+    "no": 25,
+    "name": "IBI Kosgoro 1957",
+    "venueType": "University",
+    "address": "Jagakarsa, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45830,
+    "installationStatus": "Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 26,
+    "name": "Deracikan Blok M",
+    "venueType": "Coffee Shop",
+    "address": "Blok M, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45873,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 30,
+      "venuePartner": 60,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 27,
+    "name": "Thirthy 8th",
+    "venueType": "Coffee Shop",
+    "address": "Rawa Buaya, Jakarta Barat",
+    "contractStatus": "Signed",
+    "contractDate": 45866,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 28,
+    "name": "Deracikan Coffee and Bar",
+    "venueType": "Coffee Shop",
+    "address": "Pasar Raya, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45868,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 30,
+      "venuePartner": 60,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 29,
+    "name": "Maestro Billiard South City",
+    "venueType": "Billiard",
+    "address": "South City, Tangerang",
+    "contractStatus": "Signed",
+    "contractDate": 45889,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+  },
+  {
+    "no": 30,
+    "name": "Maestro Billiard Signature",
+    "venueType": "Billiard",
+    "address": "Lebak Bulus, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45889,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 31,
+    "name": "Aksen Billiard",
+    "venueType": "Billiard",
+    "address": "Ciputat, Tangerang",
+    "contractStatus": "Signed",
+    "contractDate": 45904,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 32,
+    "name": "Primavera Billiard",
+    "venueType": "Billiard",
+    "address": "Bintaro, Tangerang Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45904,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 33,
+    "name": "Moka Kabana Coffee",
+    "venueType": "Coffee Shop",
+    "address": "Terminal 3 Soetta",
+    "contractStatus": "Signed",
+    "contractDate": 45898,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 34,
+    "name": "Kitchen Avenue RS Carolus",
+    "venueType": "Restaurant",
+    "address": "Salemba, Jakarta Pusat",
+    "contractStatus": "Signed",
+    "contractDate": 45898,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 35,
+    "name": "Kitchen Avenue Eka Hospital",
+    "venueType": "Restaurant",
+    "address": "BSD, Tangerang Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45898,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 36,
+    "name": "Play Billiard",
+    "venueType": "Billiard",
+    "address": "Fatmawati, Jakarta Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45904,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 6,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 37,
+    "name": "Blues Billiard",
+    "venueType": "Billiard",
+    "address": "Pondok Aren, Tangerang Selatan",
+    "contractStatus": "Signed",
+    "contractDate": 45922,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 38,
+    "name": "Rumah Billiard e'R Tiga",
+    "venueType": "Billiard",
+    "address": "Ciputat, Tangerang",
+    "contractStatus": "Signed",
+    "contractDate": 45922,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 39,
+    "name": "Meat.think",
+    "venueType": "Restaurant",
+    "address": "Cinere, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45909,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 40,
+    "name": "Tryfate Billiard",
+    "venueType": "Billiard",
+    "address": "Moch Kahfi, Jagakarsa",
+    "contractStatus": "Signed",
+    "contractDate": 45909,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 41,
+    "name": "Bukit Jaya Billiard",
+    "venueType": "Billiard",
+    "address": "Cibinong",
+    "contractStatus": "Signed",
+    "contractDate": 45909,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 42,
+    "name": "Jogja Billiard Margonda",
+    "venueType": "Billiard",
+    "address": "Margonda, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45939,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 43,
+    "name": "AS Bakes and Coffee",
+    "venueType": "Coffee Shop",
+    "address": "Duri Kepa, Kb Jeruk",
+    "contractStatus": "Signed",
+    "contractDate": 45922,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 44,
+    "name": "Ramen Boy",
+    "venueType": "Restaurant",
+    "address": "Duri Kepa, Kb Jeruk",
+    "contractStatus": "Signed",
+    "contractDate": 45922,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 45,
+    "name": "Gudda Coffee",
+    "venueType": "Coffee Shop",
+    "address": "Parkiran GBK",
+    "contractStatus": "Signed",
+    "contractDate": 45939,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+  },
+  {
+    "no": 46,
+    "name": "Kwang Kwang",
+    "venueType": "Restaurant",
+    "address": "Jalan Raya Abdul Ghani, Kalibaru, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45965,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (TV)"
+  },
+  {
+    "no": 47,
+    "name": "Batakoffie",
+    "venueType": "Coffee Shop",
+    "address": "Sukmajaya, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45961,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 48,
+    "name": "Misoa Fusion 369 kuningan",
+    "venueType": "Restaurant",
+    "address": "Dapur Raya, Blok M",
+    "contractStatus": "Signed",
+    "contractDate": 45972,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 49,
+    "name": "Tenggara space (billard& Cafe)",
+    "venueType": "Billiard",
+    "address": "Sukmajaya, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45964,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 50,
+    "name": "Kode-in Coffee and Eatery",
+    "venueType": "Coffee Shop",
+    "address": "Jalan Gema Insani, Sukmajaya, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45967,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 51,
+    "name": "Domain Billiard",
+    "venueType": "Billiard",
+    "address": "Serpong",
+    "contractStatus": "Signed",
+    "contractDate": 45980,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 52,
+    "name": "Underground Billiard",
+    "venueType": "Billiard",
+    "address": "Pasaraya, Blok M",
+    "contractStatus": "Signed",
+    "contractDate": 46003,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 2,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 53,
+    "name": "Cannon billiard",
+    "venueType": "Billiard",
+    "address": "Margona, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 46003,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": "Sistem pendanaan awal dari Glassbox (STB)"
+  },
+  {
+    "no": 54,
+    "name": "Antasaji Cafe Blok M",
+    "venueType": "Coffee Shop",
+    "address": "Blok M",
+    "contractStatus": "Signed",
+    "contractDate": 45912,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 55,
+    "name": "Antasaji Antasari",
+    "venueType": "Coffee Shop",
+    "address": "Antasari",
+    "contractStatus": "Signed",
+    "contractDate": 45912,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 56,
+    "name": "Panda Cafe",
+    "venueType": "Coffee Shop",
+    "address": "Cipayung Depok",
+    "contractStatus": "Signed",
+    "contractDate": 45999,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 57,
+    "name": "Sisimu Coffee",
+    "venueType": "Coffee Shop",
+    "address": "Depok",
+    "contractStatus": "Signed",
+    "contractDate": 46000,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 58,
+    "name": "Kirishima Restaurant",
+    "venueType": "Restaurant",
+    "address": "Fatmawati",
+    "contractStatus": "Signed",
+    "contractDate": 46006,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 59,
+    "name": "Alva Billiard",
+    "venueType": "Billiard",
+    "address": "Jalan Juanda, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 46020,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 60,
+    "name": "Coffee Time Depok",
+    "venueType": "Coffee Shop",
+    "address": "Tapo, Depok",
+    "contractStatus": "Signed",
+    "contractDate": 46016,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 1,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 40,
+      "venuePartner": 50,
+      "sales": 10,
+      "partner": 0
+    },
+    "notes": ""
+  },
+  {
+    "no": 61,
+    "name": "Transjakarta",
+    "venueType": "Bus Shelter",
+    "address": "DKI Jakarta",
+    "contractStatus": "Signed",
+    "contractDate": 46002,
+    "installationStatus": "Belum Terpasang",
+    "deviceCount": 290,
+    "deviceOwnership": "Glassbox",
+    "revenueShare": {
+      "glassbox": 35,
+      "venuePartner": 35,
+      "sales": 30,
+      "partner": 0
+    },
+    "notes": "Iklan dari Glassbox"
+  },
+  {
+    "no": 63,
+    "name": "Hotel Anara",
+    "venueType": "Hotel",
+    "address": "Cengkareng",
+    "contractStatus": "Signed",
+    "installationStatus": "Terpasang",
+    "deviceCount": 141,
+    "deviceOwnership": "Venue Partner",
+    "revenueShare": {
+      "glassbox": 50,
+      "venuePartner": 50,
+      "sales": 0,
+      "partner": 0
+    },
+    "notes": ""
+  }
+]
